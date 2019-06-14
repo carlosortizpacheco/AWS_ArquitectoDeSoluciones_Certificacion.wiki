@@ -103,35 +103,35 @@ Directory Service -
 
 ## Servicios de HERRAMIENTAS DE DESARROLLO
 
-CodeCommit - Tipo Github.
+**CodeCommit** - Tipo Github.
 
-CodeDeploy - Servicio que automatiza el despliegue del código a cualquier instancia.
+**CodeDeploy** - Servicio que automatiza el despliegue del código a cualquier instancia.
 
-CodePipeline - Servicio de entrega continua para pruebas rápidas.
+**CodePipeline** - Servicio de entrega continua para pruebas rápidas.
 
 ## Servicios MOVILES
 
-MobileHub -  forma de construir y testear la aplicación móvil.
+**MobileHub** -  forma de construir y testear la aplicación móvil.
 
-Cognito - Permite guardar datos de usuario de un móvil.
+**Cognito** - Permite guardar datos de usuario de un móvil.
 
-Device Farm- Permite mejorar la calidad de la aplicacion IOS o Android.
+**Device Farm**- Permite mejorar la calidad de la aplicacion IOS o Android.
 
-Mobile Analytics -  Permite medir el uso de la aplicacion movil.
+**Mobile Analytics** -  Permite medir el uso de la aplicacion movil.
 
-SNS - Servicio de notificación simple.
+**SNS** - Servicio de notificación simple.
 
 ## Servicios de APLICACIONES DE EMPRESAS
 
-WorkSpaces - Escritorio virtual en la nube
+**WorkSpaces** - Escritorio virtual en la nube
 
-WorkDocs - Es un Dropbox empresarial
+**WorkDocs** - Es un Dropbox empresarial
 
-WorkMail -  Servicio de Exchange de AWS
+**WorkMail** -  Servicio de Exchange de AWS
 
 ## Servicios de INTERNET DE LAS COSAS
 
-Internet Of Things - 
+**Internet Of Things** - 
 
 
 
