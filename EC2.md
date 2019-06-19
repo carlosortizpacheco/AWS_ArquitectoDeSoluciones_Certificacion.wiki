@@ -19,11 +19,11 @@ Amazon EC2 cambia el modelo economico de la informatica, ya que solo tendras que
 Amazon EBS le permite crear volumenes de almacenamiento y adjuntarlo a instancias de Amazon EC2. Una vez adjuntados, puede crear un sistema de archivos sobre estos volumenes, ejecutar una base de datos o darles cualquier otro uso que le daria un dispositivo de bloques. Los volumenes de Amazon EBS se colocan en una zona de disponibilidad especifica, donde se replican automaticamente para protegerlo de errores de componentes individuales.
 
 ### Tipos de Volumenes EBS
-*Proposito General SSD (GP2)
-**Diseñado para tener 99.9% de disponibilidad.
-**3 IOPS por GB y hasta 10000 IOPS y la posibilidad de ir hasta 3000 IOPS por periodos cortos de tiempo en volumenes por debajo de 1GB.
-*IOPS Aprovisionado SSD (IO1)
+* Proposito General SSD (GP2)
+** Diseñado para tener 99.9% de disponibilidad.
+** 3 IOPS por GB y hasta 10000 IOPS y la posibilidad de ir hasta 3000 IOPS por periodos cortos de tiempo en volumenes por debajo de 1GB.
+* IOPS Aprovisionado SSD (IO1)
 ** Diseñado para aplicaciones con uno intensivo de E/S, como base de datos NoSQL o relacionales grandes Usalas si necesitas mas de 10000 IOPS.
-*Magnetico (Standard)
-**El menor costo por GB de todos los tipos de volumenes EBS. Los volumenes magneticos son ideales para trabajos donde los datos son accedidos de manera infrecuente y aplicaciones donde el costo de almacenamiento es importante.
+* Magnetico (Standard)
+** El menor costo por GB de todos los tipos de volumenes EBS. Los volumenes magneticos son ideales para trabajos donde los datos son accedidos de manera infrecuente y aplicaciones donde el costo de almacenamiento es importante.
 
