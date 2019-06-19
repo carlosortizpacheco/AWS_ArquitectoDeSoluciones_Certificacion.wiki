@@ -7,23 +7,23 @@ Amazon EC2 cambia el modelo economico de la informatica, ya que solo tendras que
 * Subasta - Permite que apuestes hasta cuanto pagas por una instancia por hora y si hay disponible la tienes para ti. No te asegura disponibilidad todo el tiempo.
 
 ## Tipos de Instancias EC2 (DIRTMCG)
-*D- Densidad
-*I- IOPS
-*R- RAM
-*T- T2 Micro, barato para usos generales
-*M- Main, uso general, es el más utilizado
-*C- Computo
-*G- Gráficas.
+* D- Densidad
+* I- IOPS
+* R- RAM
+* T- T2 Micro, barato para usos generales
+* M- Main, uso general, es el más utilizado
+* C- Computo
+* G- Gráficas.
 
-## Que es EBS? (Almacenamiento Elastico de Bloque)
-Amazon EBS le permite crear volumenes de almacenamiento y adjuntarlo a instancias de Amazon EC2. Una vez adjuntados, puede crear un sistema de archivos sobre estos volumenes, ejecutar una base de datos o darles cualquier otro uso que le daria un dispositivo de bloques. Los volumenes de Amazon EBS se colocan en una zona de disponibilidad especifica, donde se replican automaticamente para protegerlo de errores de componentes individuales.
+## Que es EBS? (Almacenamiento Elástico de Bloque)
+Amazon EBS le permite crear volúmenes de almacenamiento y adjuntarlo a instancias de Amazon EC2. Una vez adjuntados, puede crear un sistema de archivos sobre estos volúmenes, ejecutar una base de datos o darles cualquier otro uso que le daría un dispositivo de bloques. Los volúmenes de Amazon EBS se colocan en una zona de disponibilidad especifica, donde se replican automáticamente para protegerlo de errores de componentes individuales.
 
-### Tipos de Volumenes EBS
-* Proposito General SSD (GP2)
+### Tipos de Volúmenes EBS
+* Propósito General SSD (GP2)
 ** Diseñado para tener 99.9% de disponibilidad.
-** 3 IOPS por GB y hasta 10000 IOPS y la posibilidad de ir hasta 3000 IOPS por periodos cortos de tiempo en volumenes por debajo de 1GB.
+** 3 IOPS por GB y hasta 10000 IOPS y la posibilidad de ir hasta 3000 IOPS por periodos cortos de tiempo en volúmenes por debajo de 1GB.
 * IOPS Aprovisionado SSD (IO1)
-** Diseñado para aplicaciones con uno intensivo de E/S, como base de datos NoSQL o relacionales grandes Usalas si necesitas mas de 10000 IOPS.
-* Magnetico (Standard)
-** El menor costo por GB de todos los tipos de volumenes EBS. Los volumenes magneticos son ideales para trabajos donde los datos son accedidos de manera infrecuente y aplicaciones donde el costo de almacenamiento es importante.
+** Diseñado para aplicaciones con uno intensivo de E/S, como base de datos NoSQL o relacionales grandes Úsalas si necesitas mas de 10000 IOPS.
+* Magnético (Standard)
+** El menor costo por GB de todos los tipos de volúmenes EBS. Los volúmenes magnéticos son ideales para trabajos donde los datos son accedidos de manera infrecuente y aplicaciones donde el costo de almacenamiento es importante.
 
