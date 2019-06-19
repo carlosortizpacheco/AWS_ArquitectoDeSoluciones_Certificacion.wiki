@@ -27,3 +27,13 @@ Amazon EBS le permite crear volúmenes de almacenamiento y adjuntarlo a instanci
 * Magnético (Standard)
 ** El menor costo por GB de todos los tipos de volúmenes EBS. Los volúmenes magnéticos son ideales para trabajos donde los datos son accedidos de manera infrecuente y aplicaciones donde el costo de almacenamiento es importante.
 
+
+# Grupos de Ubicación EC2
+Un grupo de ubicación es una agrupación lógica de instancias dentro de una sola zona de disponibilidad. El uso de grupos de colocación permite que las aplicaciones trabajen en una baja latencia para aplicaciones que se benefician de baja latencia de red, alto rendimiento de la red o ambos.
+Un grupo de ubicación no se puede dividir en múltiples zonas de disponibilidad.
+El nombre debe ser único dentro de tu cuenta de AWS.
+Solo cierto tipo de instancias pueden lanzarse en un grupo de disponibilidad (Optimizadas para computación, memoria, almacenamiento,GPU).
+AWS recomienda instancias homogéneas dentro de un grupo de ubicación.
+No puedes unir grupos de ubicación.
+No puedes mover una instancia existente a un grupo de ubicación.
+Puedes crear una AMI de una instancia existente y luego lanza una instancia desde la AMI en un grupo de ubicación.
