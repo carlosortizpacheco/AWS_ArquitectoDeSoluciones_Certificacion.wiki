@@ -1,0 +1,5 @@
+AWS Importar/Exportar Disco posibilita mover grandes cantidades de datos desde y hacia AWS utilizando dispositivos de almacenamiento portatil para el transporte. Transfiere sus datos desde y hacia dispositivos de almacenamiento utilizando la red interna de alta velocidad de Amazon, sin ir a traves de internet.
+
+## Snowball vs Importar/Exportar Disco
+Snowball proveera una experiencia más rápida, simple y menos costosa que Importar/Exportar Disco en la mayoría de los casos.
+Con Snowball no es necesario adquirir hardware o escribir ningún código para transferir sus datos. Cada equipo de Snowball puede transferir hasta 50TB de datos, y múltiples equipos pueden ser utilizados en paralelo. Utiliza contendedores resistentes, encriptacion de 256 bits y un módulo de estándar industrial TPM, todo diseñado para garantizar la seguridad y la cadena de custodia de sus datos, así como también reducir la carga de administración involucrada en la transferencia de datos desde y/o hacia AWS.
