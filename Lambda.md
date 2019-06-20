@@ -1,0 +1,3 @@
+AWS Lambda es un servicio de computación donde se puede subir código y crear una función Lambda. AWS lambda se encarga de aprovisionamiento y la gestión de los servidores que se utilizan para ejecutar el código. Usted no tiene que preocuparse acerca de los sistemas operativos, parches, escalado,etc. Puede utilizar Lambda de la siguiente manera:
+*  Como un servicio de computación orientada a eventos donde AWS Lambda ejecuta el código en respuesta a los eventos. Estos eventos podrían ser los cambios de datos en un deposito de Amazon S3 o una tabla de Amazon DynamoDB.
+* Como un servicio de computación para ejecutar el código en respuesta a las peticiones HTTP utilizando Amazon API de puerta de enlace o llamadas API realizadas utilizando AWS SDK. 
