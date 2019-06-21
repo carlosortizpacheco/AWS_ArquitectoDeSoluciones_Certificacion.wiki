@@ -1,0 +1,10 @@
+Amazon RedShift es un servicio de almacenamiento, totalmente gestionado, a escala de petabytes, rápido y potente en la nube. Los clientes pueden empezar poco a poco por solo $0.25 por hora sin compromiso o costos iniciales y escala a un petabyte por mas de $1000 por terabyte por año, menos de una décima parte de la mayoría de las otras soluciones de almacenamiento de datos.
+
+### Almacenamiento de Datos en Columnas
+En lugar de almacenar los datos como una serie de filas, Amazon RedShift organiza los datos por columna. A diferencia de los sistema basados en filas, que son ideales para el procesamiento de transacciones, los sistemas basados en columnas son ideales para el almacenamiento de datos y análisis, donde las consultas a menudo implican agregados realizados en grandes conjuntos de datos. Dado que solo las columnas que participan en las consultas de datos son procesados y se almacenan secuencialmente en el soporte de almacenamiento, los sistemas basados en columna requieren muchos menos E/S, en gran medida mejora el rendimiento de consultas.
+
+### Compresión Avanzada (Advanced Compression)
+En los almacenes de datos de columnas se puede comprimir mucho mas que en los almacenes de datos basados en filas porque los datos similares se almacena de forma secuencial en el disco. Amazon Redshift emplea múltiples técnicas de compresión y  a menudo se puede lograr una compresión significativa con respecto a los tradicionales de datos relacionales. Ademas, Amazon Redshift no requiere indices o vistas materializadas y por lo tanto menos espacio que los sistemas tradicionales de bases de datos relacionales. Al cargar datos en una tabla vacía, Amazon Redshift hace un muestreo automáticamente de tus datos y selecciona el esquema de compresión mas adecuado.
+
+### Procesamiento Paralelo Masivo (MPP)
+Distribuye automáticamente la carga de datos y consulta en todos los nodos. Amazon Redshift hace que sea fácil de añadir nodos a su almacén de datos y le permite mantener el rendimiento de las consultas rápidas a medida que el almacén de datos crece.
