@@ -1,0 +1,3 @@
+El transcodificador convierte archivos multimedia de su formato original a diferentes formatos reproducibles en smartphones, tablets, PCs, etc. 
+Provee preconfiguraciones para transcodificar formatos populares, lo que significa que no es necesario probar que configuración es la ideal en ciertos dispositivos en particular.
+El costo es basado en los minutos utilizados para transcodificar y la resolución en la que fue realizada.
